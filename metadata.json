@@ -1,0 +1,5 @@
+{
+  "name": "MotionVault: AI Inspiration Bank",
+  "description": "A sophisticated digital library for motion designers and video editors. Use Gemini AI to automatically tag, categorize, and analyze inspiration from YouTube and Pinterest links.",
+  "requestFramePermissions": []
+}
